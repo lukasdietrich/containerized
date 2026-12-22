@@ -1,5 +1,0 @@
-{
-	"name": "ghcr.io/paperless-ngx/paperless-ngx",
-	"datasource": "docker",
-	"version": "3.0.3"
-}
